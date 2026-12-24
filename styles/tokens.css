@@ -43,6 +43,10 @@
   --olp-badge-background-new: #2563eb;
   --olp-badge-text-new: #eff6ff;
 
+  /* Badge-Count (node 11370:3757) */
+  --olp-badge-background-number: #e32115;
+  --olp-badge-text-number: #f9f9f9;
+
   /* Inline banner (node 11370:3938) */
   --olp-inline-message-background-brand: #320906;
   --olp-inline-message-border-brand: #4a0d10;
@@ -76,6 +80,8 @@
   --olp-body-line-height: 1.375rem;
   --olp-description-size: 0.875rem;
   --olp-description-line-height: 1.25rem;
+  --olp-condition-size: 0.75rem;
+  --olp-condition-line-height: 1.25rem;
   --olp-letter-spacing: 0.01px;
 
   /* Spacing, shape */
