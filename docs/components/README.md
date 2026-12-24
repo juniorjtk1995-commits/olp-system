@@ -5,6 +5,7 @@
 | Button | [button.md](button.md) | ร่าง (รอดีไซเนอร์รีวิว) | 24 ธ.ค. 2026 |
 | Badge | [badge.md](badge.md) | ร่าง (รอดีไซเนอร์รีวิว) | 24 ธ.ค. 2026 |
 | Inline banner | [inline-banner.md](inline-banner.md) | ร่าง (รอดีไซเนอร์รีวิว) | 24 ธ.ค. 2026 |
+| Chip | [chip.md](chip.md) | ร่าง (รอดีไซเนอร์รีวิว) | 24 ธ.ค. 2026 |
 
 ## เพิ่มเอกสารของ Component ใหม่
 

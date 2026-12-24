@@ -55,6 +55,16 @@
   --olp-inline-message-text-neutral: #f9f9f9;
   --olp-hyperlink-text-default: #f9f9f9;
 
+  /* Chip (node 11370:5578) */
+  --olp-chip-background-default: #262626;
+  --olp-chip-text-default: #f9f9f9;
+  --olp-chip-background-pressed: #262626;
+  --olp-chip-text-pressed: #f9f9f9;
+  --olp-chip-background-disabled: #262626;
+  --olp-chip-text-disabled: #6e6e6e;
+  --olp-chip-background-selected: #cb333b;
+  --olp-chip-text-selected: #f9f9f9;
+
   /* Typography */
   --olp-font-family-brand: var(--font-ibm-plex-sans-thai, "IBM Plex Sans Thai"), sans-serif;
   --olp-font-weight-regular: 400;

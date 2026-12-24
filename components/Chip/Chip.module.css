@@ -1,0 +1,78 @@
+.chip {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  padding-inline: var(--olp-spacing-lg);
+  border: 0;
+  border-radius: var(--olp-radius-pill);
+  background: var(--olp-chip-background-default);
+  color: var(--olp-chip-text-default);
+  font-family: var(--olp-font-family-brand);
+  font-size: var(--olp-description-size);
+  line-height: var(--olp-description-line-height);
+  letter-spacing: var(--olp-letter-spacing);
+  white-space: nowrap;
+  cursor: pointer;
+  --icon-image: url("/olp/icons/circle-16-default.svg");
+}
+
+.md {
+  height: 36px;
+  gap: var(--olp-spacing-sm);
+  padding-block: var(--olp-spacing-md);
+  font-weight: var(--olp-font-weight-semi-bold);
+}
+
+.sm {
+  height: 28px;
+  gap: var(--olp-spacing-xs);
+  padding-block: var(--olp-spacing-sm);
+  font-weight: var(--olp-font-weight-regular);
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--olp-chip-background-selected);
+  color: var(--olp-chip-text-selected);
+}
+
+/* data-state lets Storybook show the pressed look without a pointer. */
+.chip:is(:active, [data-state="pressed"]):not(:disabled, [aria-pressed="true"]) {
+  background:
+    linear-gradient(var(--olp-color-black-40), var(--olp-color-black-40)),
+    var(--olp-chip-background-pressed);
+  color: var(--olp-chip-text-pressed);
+}
+
+.chip:disabled {
+  background: var(--olp-chip-background-disabled);
+  color: var(--olp-chip-text-disabled);
+  cursor: not-allowed;
+  --icon-image: url("/olp/icons/circle-16-disabled.svg");
+}
+
+.chip:focus-visible {
+  outline: 2px solid var(--olp-color-text);
+  outline-offset: 2px;
+}
+
+.icon {
+  display: flex;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.placeholderIcon {
+  width: 16px;
+  height: 16px;
+  background: var(--icon-image) center / contain no-repeat;
+}
+
+/* A 6px dot at the top of the 20px text line. */
+.dot {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  margin-bottom: 14px;
+  background: url("/olp/icons/badge-dot-6.svg") center / contain no-repeat;
+}
