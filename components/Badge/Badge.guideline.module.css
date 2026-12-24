@@ -1,0 +1,37 @@
+.demo { composes: demo from "../Button/Button.guideline.module.css"; }
+.controls { composes: controls from "../Button/Button.guideline.module.css"; }
+.preview { composes: preview from "../Button/Button.guideline.module.css"; }
+.screen { composes: screen from "../Button/Button.guideline.module.css"; }
+.mark { composes: mark from "../Button/Button.guideline.module.css"; }
+
+.controls input {
+  padding: 6px 10px;
+  border: 1px solid #e6e6ea;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.part {
+  position: relative;
+  margin-top: 16px;
+}
+
+.part .atSide { top: 0; left: -36px; }
+.part .atLabel { top: -36px; left: calc(50% - 12px); }
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 13px;
+}
