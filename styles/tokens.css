@@ -9,8 +9,8 @@
   --olp-color-black-40: rgb(15 15 15 / 40%);
 
   /* Button: primary */
-  --olp-button-primary-background-default: #cb333b;
-  --olp-button-primary-background-pressed: #cb333b;
+  --olp-button-primary-background-default: #03277b;
+  --olp-button-primary-background-pressed: #03277b;
   --olp-button-primary-background-disabled: #262626;
   --olp-button-primary-text-default: #f9f9f9;
   --olp-button-primary-text-pressed: #f9f9f9;
