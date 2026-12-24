@@ -1,0 +1,7 @@
+.dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  background: url("/olp/icons/badge-dot-6.svg") center / contain no-repeat;
+}

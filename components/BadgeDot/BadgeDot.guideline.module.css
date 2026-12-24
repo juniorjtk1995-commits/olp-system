@@ -1,0 +1,27 @@
+.demo { composes: demo from "../Badge/Badge.guideline.module.css"; }
+.controls { composes: controls from "../Badge/Badge.guideline.module.css"; }
+.preview { composes: preview from "../Badge/Badge.guideline.module.css"; }
+.screen { composes: screen from "../Badge/Badge.guideline.module.css"; }
+.mark { composes: mark from "../Badge/Badge.guideline.module.css"; }
+
+.part {
+  position: relative;
+  display: flex;
+  margin-top: 16px;
+}
+
+.part .atSide { top: -9px; left: -36px; }
+
+.item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 13px;
+}
+
+.name {
+  display: flex;
+  gap: 4px;
+}

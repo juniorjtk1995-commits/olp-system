@@ -1,0 +1,18 @@
+.count {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 16px;
+  max-width: 24px;
+  padding: var(--olp-spacing-xs) var(--olp-spacing-sm) 0;
+  border-radius: var(--olp-radius-pill);
+  background: var(--olp-badge-background-number);
+  color: var(--olp-badge-text-number);
+  font-family: var(--olp-font-family-brand);
+  font-weight: var(--olp-font-weight-semi-bold);
+  font-size: var(--olp-condition-size);
+  line-height: var(--olp-condition-line-height);
+  letter-spacing: var(--olp-letter-spacing);
+  white-space: nowrap;
+}
