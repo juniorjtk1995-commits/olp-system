@@ -1,0 +1,48 @@
+/*
+ * OLP System design tokens.
+ * Source: Figma "Olympus", node 11370:3373. Names follow the Figma variables.
+ */
+:root {
+  /* Base color */
+  --olp-color-background: #0f0f0f;
+  --olp-color-text: #f9f9f9;
+  --olp-color-black-40: rgb(15 15 15 / 40%);
+
+  /* Button: primary */
+  --olp-button-primary-background-default: #cb333b;
+  --olp-button-primary-background-pressed: #cb333b;
+  --olp-button-primary-background-disabled: #262626;
+  --olp-button-primary-text-default: #f9f9f9;
+  --olp-button-primary-text-pressed: #f9f9f9;
+  --olp-button-primary-text-disabled: #6e6e6e;
+
+  /* Button: outlined */
+  --olp-button-outline-border-default: #ffffff;
+  --olp-button-outline-border-pressed: #404040;
+  --olp-button-outline-border-disabled: #9f9f9f;
+  --olp-button-outline-text-default: #f9f9f9;
+  --olp-button-outline-text-pressed: #6e6e6e;
+  --olp-button-outline-text-disabled: #9b9b9b;
+
+  /* Button: text */
+  --olp-button-text-text-default: #f9f9f9;
+  --olp-button-text-text-pressed: #9b9b9b;
+  --olp-button-text-text-disabled: #6e6e6e;
+
+  /* Typography */
+  --olp-font-family-brand: var(--font-ibm-plex-sans-thai, "IBM Plex Sans Thai"), sans-serif;
+  --olp-font-weight-semi-bold: 600;
+  --olp-sub-heading-size: 1.125rem;
+  --olp-sub-heading-line-height: 1.625rem;
+  --olp-description-size: 0.875rem;
+  --olp-description-line-height: 1.25rem;
+  --olp-letter-spacing: 0.01px;
+
+  /* Spacing, shape */
+  --olp-spacing-sm: 4px;
+  --olp-spacing-md: 8px;
+  --olp-spacing-lg: 12px;
+  --olp-spacing-3xl: 24px;
+  --olp-radius-sm: 8px;
+  --olp-border-sm: 1px;
+}
