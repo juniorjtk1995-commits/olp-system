@@ -1,0 +1,122 @@
+/* An inset shadow draws the border without adding size, as in Figma. */
+.banner {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--olp-spacing-md);
+  width: 100%;
+  max-width: 390px;
+  padding: var(--olp-spacing-lg) var(--olp-spacing-xl);
+  border-radius: var(--olp-radius-md);
+  box-shadow: inset 0 0 0 var(--olp-border-sm) var(--border-color);
+  font-family: var(--olp-font-family-brand);
+  letter-spacing: var(--olp-letter-spacing);
+  overflow-wrap: anywhere;
+}
+
+.announce {
+  --border-color: var(--olp-inline-message-border-brand);
+  background: var(--olp-inline-message-background-brand);
+  color: var(--olp-inline-message-text-brand);
+}
+
+/* Figma names this type's variables "warning". */
+.information {
+  --border-color: var(--olp-inline-message-border-warning);
+  background: var(--olp-inline-message-background-warning);
+  color: var(--olp-inline-message-text-warning);
+}
+
+.neutral {
+  --border-color: var(--olp-inline-message-border-neutral);
+  background: var(--olp-inline-message-background-neutral);
+  color: var(--olp-inline-message-text-neutral);
+}
+
+.header {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--olp-spacing-sm);
+  width: 100%;
+  padding-right: var(--olp-spacing-3xl);
+}
+
+.leadingIcon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: url("/olp/icons/info-32.svg") center / contain no-repeat;
+}
+
+.title,
+.description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  margin: 0;
+  overflow: hidden;
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+  -webkit-line-clamp: 2;
+  font-size: var(--olp-sub-heading-size);
+  font-weight: var(--olp-font-weight-semi-bold);
+  line-height: var(--olp-sub-heading-line-height);
+}
+
+/*
+ * Figma trims the space above and below this text. Negative margins do the same
+ * without clipping Thai marks, which text-box-trim would do with a line clamp.
+ */
+.description {
+  width: 100%;
+  margin-block: -5px -6px;
+  -webkit-line-clamp: 3;
+  font-size: var(--olp-body-size);
+  font-weight: var(--olp-font-weight-regular);
+  line-height: var(--olp-body-line-height);
+}
+
+/* 36px button that overhangs the header, so it does not push the content. */
+.close {
+  position: absolute;
+  top: -4px;
+  right: -10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--olp-radius-pill);
+  background: transparent;
+  cursor: pointer;
+}
+
+.closeIcon {
+  width: 24px;
+  height: 24px;
+  background: url("/olp/icons/close-24.svg") center / contain no-repeat;
+}
+
+.action {
+  position: relative;
+  color: var(--olp-hyperlink-text-default);
+  font-size: var(--olp-body-size);
+  font-weight: var(--olp-font-weight-semi-bold);
+  line-height: var(--olp-body-line-height);
+  text-decoration: underline;
+  text-underline-position: from-font;
+  text-decoration-thickness: from-font;
+}
+
+.close:focus-visible,
+.action:focus-visible {
+  outline: 2px solid var(--olp-color-text);
+  outline-offset: 2px;
+}

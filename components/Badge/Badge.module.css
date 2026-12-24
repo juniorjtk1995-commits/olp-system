@@ -1,0 +1,53 @@
+.badge {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  min-width: 24px;
+  max-width: 120px;
+  padding: var(--olp-spacing-xs) var(--olp-spacing-md);
+  border-radius: var(--olp-radius-pill);
+  font-family: var(--olp-font-family-brand);
+  font-weight: var(--olp-font-weight-bold);
+  font-size: var(--olp-description-size);
+  line-height: var(--olp-description-line-height);
+}
+
+.label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.discount {
+  background: var(--olp-badge-background-discount);
+  color: var(--olp-badge-text-discount);
+}
+
+.warning {
+  background: var(--olp-badge-background-warning);
+  color: var(--olp-badge-text-warning);
+}
+
+/* Figma names the error variant's variables "brand". */
+.error {
+  background: var(--olp-badge-background-brand);
+  color: var(--olp-badge-text-brand);
+}
+
+.info {
+  background: var(--olp-badge-background-info);
+  color: var(--olp-badge-text-info);
+}
+
+.neutral {
+  background: var(--olp-badge-background-neutral);
+  color: var(--olp-badge-text-neutral);
+}
+
+.new {
+  background: var(--olp-badge-background-new);
+  color: var(--olp-badge-text-new);
+}

@@ -1,0 +1,140 @@
+.demo {
+  overflow: hidden;
+  border: 1px solid #e6e6ea;
+  border-radius: 16px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.controls label {
+  display: grid;
+  gap: 4px;
+  color: #6b6b73;
+  font-size: 12px;
+}
+
+.controls select {
+  min-width: 140px;
+  padding: 6px 10px;
+  border: 1px solid #e6e6ea;
+  border-radius: 8px;
+  background: #fff;
+  color: #16161a;
+  font: inherit;
+  font-size: 14px;
+}
+
+.preview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  background: var(--olp-color-background);
+}
+
+.preview a {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: #fff;
+  color: #16161a;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.demo pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  font-size: 13px;
+}
+
+.anatomy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 56px 72px;
+}
+
+.part {
+  position: relative;
+}
+
+.mark {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  color: #16161a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Number positions follow the lg button: 24px padding, 24px icon. */
+.atSide { top: 12px; left: -36px; }
+.atStart { top: -36px; left: 24px; }
+.atLabel { top: -36px; left: calc(50% + 4px); }
+.atEnd { top: -36px; right: 24px; }
+
+.screen,
+.phone {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--olp-color-background);
+  color: var(--olp-color-text);
+}
+
+.screen strong {
+  align-self: flex-start;
+}
+
+.screen i {
+  align-self: flex-start;
+  width: 80%;
+  height: 8px;
+  border-radius: 4px;
+  background: #2a2a2a;
+}
+
+.screen i + i {
+  width: 55%;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.phone {
+  justify-content: flex-end;
+  min-height: 150px;
+}
+
+.noGap {
+  padding-inline: 0;
+}
+
+/* Deliberately breaks BTN-02 for its "Don't" picture. */
+.screen .wrap {
+  width: 100%;
+  height: auto;
+  white-space: normal;
+}

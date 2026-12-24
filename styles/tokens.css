@@ -29,20 +29,54 @@
   --olp-button-text-text-pressed: #9b9b9b;
   --olp-button-text-text-disabled: #6e6e6e;
 
+  /* Badge (node 11370:3668) */
+  --olp-badge-background-discount: #134e4a;
+  --olp-badge-text-discount: #f0fdfa;
+  --olp-badge-background-warning: #422006;
+  --olp-badge-text-warning: #fef9c3;
+  --olp-badge-background-brand: #320906;
+  --olp-badge-text-brand: #fff1f2;
+  --olp-badge-background-info: #1e3a8a;
+  --olp-badge-text-info: #dbeafe;
+  --olp-badge-background-neutral: #525252;
+  --olp-badge-text-neutral: #f5f5f5;
+  --olp-badge-background-new: #2563eb;
+  --olp-badge-text-new: #eff6ff;
+
+  /* Inline banner (node 11370:3938) */
+  --olp-inline-message-background-brand: #320906;
+  --olp-inline-message-border-brand: #4a0d10;
+  --olp-inline-message-text-brand: #fff1f2;
+  --olp-inline-message-background-warning: #422006;
+  --olp-inline-message-border-warning: #854d0e;
+  --olp-inline-message-text-warning: #f9f9f9;
+  --olp-inline-message-background-neutral: #262626;
+  --olp-inline-message-border-neutral: #404040;
+  --olp-inline-message-text-neutral: #f9f9f9;
+  --olp-hyperlink-text-default: #f9f9f9;
+
   /* Typography */
   --olp-font-family-brand: var(--font-ibm-plex-sans-thai, "IBM Plex Sans Thai"), sans-serif;
+  --olp-font-weight-regular: 400;
   --olp-font-weight-semi-bold: 600;
+  --olp-font-weight-bold: 700;
   --olp-sub-heading-size: 1.125rem;
   --olp-sub-heading-line-height: 1.625rem;
+  --olp-body-size: 1rem;
+  --olp-body-line-height: 1.375rem;
   --olp-description-size: 0.875rem;
   --olp-description-line-height: 1.25rem;
   --olp-letter-spacing: 0.01px;
 
   /* Spacing, shape */
+  --olp-spacing-xs: 2px;
   --olp-spacing-sm: 4px;
   --olp-spacing-md: 8px;
   --olp-spacing-lg: 12px;
+  --olp-spacing-xl: 16px;
   --olp-spacing-3xl: 24px;
   --olp-radius-sm: 8px;
+  --olp-radius-md: 12px;
+  --olp-radius-pill: 9999px;
   --olp-border-sm: 1px;
 }
